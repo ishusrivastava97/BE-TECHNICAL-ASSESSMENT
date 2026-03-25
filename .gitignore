@@ -1,0 +1,17 @@
+# Windows and Docker
+.DS_Store
+*.log
+*.json
+*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Mock Server specific exceptions
+!mock-server/data/customers.json
+!mock-server/requirements.txt
+!pipeline-service/requirements.txt
