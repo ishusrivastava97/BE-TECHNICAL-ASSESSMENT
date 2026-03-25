@@ -15,17 +15,31 @@ A Dockerized data pipeline with 3 services:
 - **dlt (Data Load Tool)** — Pagination & upsert pipeline
 - **Docker & Docker Compose** — Container orchestration
 
-## Getting Started
+## Local Setup Instructions
 
-1. Start all services (first run will build images):
+### Prerequisites
+1. **Git**: To clone the repository.
+2. **Docker** and **Docker Compose**: Must be installed and running on your machine (e.g., Docker Desktop).
+
+### Step-by-Step Setup
+
+1. **Clone the repository:**
+```bash
+git clone https://github.com/ishusrivastava97/BE-TECHNICAL-ASSESSMENT.git
+cd BE-TECHNICAL-ASSESSMENT
+```
+
+2. **Start all services:**
+Run this command from the project root (where `docker-compose.yml` is located). The first time will take a moment to build the images.
 ```bash
 docker-compose up -d --build
 ```
 
-2. Verify all containers are running:
+3. **Verify running containers:**
 ```bash
 docker-compose ps
 ```
+You should see 3 containers running: `postgres`, `mock-server`, and `pipeline-service`.
 
 ## Endpoints
 
